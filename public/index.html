@@ -30,6 +30,8 @@
   try {
     const t = localStorage.getItem('theme');
     if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
+    // 당분간 다크 모드 고정 (nebula.kim/switcher.js 의 DARK_ONLY 와 같이). 되돌릴 땐 이 줄만 지우면 위 줄(저장된 설정)이 다시 적용됨
+    document.documentElement.dataset.theme = 'dark';
   } catch {}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
